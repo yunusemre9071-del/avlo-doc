@@ -1,0 +1,526 @@
+﻿Averon Veteran Logistical Operations         Employee Handbook
+
+
+This handbook provides an overview of the principles, processes, rules and guidelines that support our daily work
+
+
+
+
+
+
+  
+
+
+
+
+
+
+
+
+
+
+General info on how points work
+
+
+
+
+Event:
+	Activity points:
+	Points:
+	Shift
+	1
+	3
+	Gamenight
+	1
+	2
+	Joint shift
+	2
+	5
+	Joint gamenight
+	2
+	4
+	Inspection
+	2
+	5
+	Award Tier 1
+	1
+	3
+	Award Tier 2
+	2
+	5
+	Award Tier 3
+	3
+	10
+	
+
+
+Normal shifts give 3 points + bonus by shift host and additional points by getting awards.
+
+Events like inspections give about 5 points, while gamenights give 2 points + awards.
+
+Joints with other factions will give 4 / 5 + awards.
+
+
+Space left blank intentionally
+Official ways to obtain points:
+1) Attending events.
+2) You can also get points for contributing to AVLO 
+(eg. Posters, joint planning, etc.)
+3)Awards will give some points depending on how hard it is to achieve said award.
+
+GENERAL RULES:
+1) Begging for additional points is forbidden.
+2) Abuse of points commands is strictly forbidden.
+
+
+
+   RANK STRUCTURE
+All personnel are to be respectful to their superiors and colleagues
+Low ranks:
+Civilian
+The civilians are new recruits for AVLO, awaiting an orientation in order to officially get accepted into AVLO.
+Obtainment: Join the Discord Server
+	Trainee Logistical Operative
+After passing an application, TLOs are the newest employees of AVLO, they are inexperienced, and they still have to prove themselves worthy of becoming a permanent AVLO member.
+Obtainment: Pass an application.
+	Junior Logistical Operative
+After attending a few events, JLOs are now more familiar with how AVLO operates, they will attend more events and soon be promoted to LO.
+Obtainment: Pass probationary phase.
+	Logistical Operative
+After attending even more events, LOs are familiar with how AVLO operates, and can follow the supply routes without checking the map.
+Obtainment:Get 15 AP and 75 P.
+	Senior Logistical Operative
+SLOs are the one of the most experienced LR members of AVLO, they know where all Logistically important locations are at.
+Obtainment:Get 30 AP and 150 P.
+	Specialist Logistical Operative
+After being handpicked for excellent performance, SpecLOs now may co-host events with MRs.
+Obtainment: Get handpicked for excellent performance.
+Perks: May co-host events (not ceremonies). Higher chance of becoming an MR.
+	
+
+Space left intentionally blank.
+Middle Ranks:
+
+
+
+
+Assistant Supplies Officer
+Probationary MR
+
+
+Obtainment: Pass an MR application.
+Perks: May host events. Access to MR abilities in game and in the Discord server.
+	Supplies Officer
+After passing the probationary phase, SOs are the first actual MR rank in AVLO.
+
+
+Obtainment: Pass MR probationary phase by hosting 4 shifts and 6 events total before the next MR applications release.
+	Supply Routes Planner
+After hosting some events, SRPs are more familiar with how to host events.
+
+
+Obtainment: Host 5 shifts after passing the MR probationary phase.
+	Senior Supply Manager
+
+
+Obtainment: Host 15 shift and 25 events in total.
+	Supply Routes Manager
+
+
+Obtainment: Get handpicked by Head operations manager.
+Perks: Same as SO and ability to manage MRs.
+MR oversight
+	Advisory Board
+Retired HR/Hi-COM
+	
+
+
+
+
+
+
+
+Space left intentionally blank
+
+
+
+
+
+
+
+High Ranks:
+
+
+
+
+
+
+
+Junior Operations Manager
+
+Obtainment: Get handpicked by MS+
+	Senior Operations Manager
+
+Obtainment: Get handpicked by MS+
+	Head Operations Manager
+
+Obtainment: Get handpicked by MS+
+	Management Supervisor
+HR oversight
+
+Obtainment: Get handpicked by Hi-COM
+	
+
+
+
+
+
+
+
+Space left intentionally blank
+
+
+
+
+
+
+
+
+High Command
+
+
+
+
+
+Major Manager
+
+The Major Manager is the first HC rank. Handpicked by AOO+ they are responsible for managing HR and below.
+Obtainment: Get handpicked by AOO+  
+	Assistant Operations Organiser
+AOO is the 3rd in command of the AVLO rank structure carrying out orders and commands by the LOO and OC
+Obtainment: Get selected by LOO+
+Currently: N/A
+	Lead Operations Organiser
+The LOO is 2nd in command next to the OC they serve as the direct command and CEO.
+Obtainment: Get selected by OC or previous LOO
+Currently: Yunu123
+	
+
+
+
+
+
+Operations Commander
+Supreme leader of AVLO
+Obtainment: Good luck
+Currently: oros
+Former: karthiktiger4
+	
+
+Divisions
+This chapter will cover (most) of the current divisions
+The divisions' respective subdivisions are also in this chapter.
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+Space left intentionally blank
+Ethics and Moderation
+Ethics and Moderation ióare our Discord servers’ moderators, they are responsible for enforcing the rules in our Discord servers’.
+
+Note: They are separate from enforcing rules on events!
+Divisional Workforce Integrity Upkeep
+
+DWIU is AVLO’s first and only anti-stim division. The main purpose of DWIU is to prevent stimming in all kinds of events.
+
+
+
+
+
+
+
+
+
+
+
+
+
+DWIU officers wear a blue vest, a civil defense armband and a white Civil Defense Police helmet.
+
+This uniform is standard for standard DWIU units, with the only exceptions being the outfits approved by Hi-COM.
+
+
+DWIU officers are our stim-police, which means, they have near the same authority as MRs on events, they may warn, shoot, and detain you if you misbehave on any event.
+
+
+How to join?
+You can join by passing an application, but it is restricted to LO+ only.
+ 173rd Engineering and Building Section
+
+
+The 173rd E&BS are the builders and creators of our games, bots and logos.
+
+
+These people have proven that they have exceptional talent in creating and managing such things.
+Ministry of Diplomacy
+
+I do not have the brain capacity to write a full description, so in a nutshell: these guys are external affairs.
+The 61st Aerial Supply Team
+
+
+These people have proven to have the ability to pilot helicopters, they are the logistical helicopter pilots within AVLO.
+
+
+
+
+How to join:
+Pass an application cycle.
+
+
+Clothing regulations
+
+DURING EVERY AND ALL OFFICIAL EVENTS HOSTED IN AVLO OR DURING AN EVENT YOU PARTICIPATE IN AS A PART OF AVLO, YOU ARE TO FOLLOW THESE REGULATIONS!
+BREAKING THESE REGULATIONS WILL RESULT IN PUNISHMENT!
+
+1., Your avatar is to resemble a HUMAN on official events, and when interacting with others while representing AVLO.
+Members found breaking this rule will be punished/severely punished depending on the severity.
+
+
+2., Your avatar may NOT have any NSFW/NSFL features!
+Members found breaking this rule will be severely punished!
+
+
+3., Accessories may NOT cover your entire body, resemble what we do not represent as AVLO, and may not be similar to outfits not your rank.
+Members found breaking this rule will be punished/severely punished depending on severity.
+
+
+4., Your hair may NOT clip through your hats, helmets, caps, berets etc.
+
+
+5., Avatars may NOT break our and Averon’s rules!
+
+6., Your skin color must look HUMAN (not white or noobic yellow)!
+
+
+OUTDATED
+
+
+
+
+
+IN GENERAL:
+AVLO always drives on the right side of the road during 
+Naramo operations
+
+DURING SHIFTS:
+
+
+
+GENERAL RULES:
+1) Always drive on the right side of the road.
+2) Do not crash into other vehicles or overtake them.
+3) During a shift ALWAYS listen to the host and do not use the soundboards.
+4) If you get 3 or more strikes you will be asked to leave the shift or you will be kicked from the VC or timeouted.
+5) MR+ are required to check IDs of the attendees to check for certifications.
+
+Rule 1) Use common sense: This is a basic rule if you think something might offend someone don't say it. Words can really hurt people and we want everyone to be happy. 
+
+Rule 2) Harassment and where to draw the line: Again we want everyone to freely express themselves, but do know where to draw the line. This rule also indicates that not to call anyone racial slurs or use any type of words which have a direct "malicious or hateful” intent. 
+
+
+Rule 3) Advertising: We don't want any of our members to advertise any type of faction, clan, community you are in. You either promote your faction in a dedicated channel or get permission to DM them whatever your advertising.
+
+
+Rule 4)NSFW: Keep the chat friendly and nice, NO NSFW of any kind will be tolerated and will result in a blacklist from NALC.
+
+
+ Rule 5) Respect for Staff: Members must conduct themselves in a respectful and responsible manner at all times. Any actions that may harm staff or other members are strictly prohibited. If assistance is needed, please create a support ticket or contact a member of staff directly. Any unclear or missing rules must not be exploited; instead, refer the matter to HC for clarification. 
+
+
+Rule 6) Have fun: This faction is a place to rest your feeling and tense down, we will always try to harbour the best community and moderation. 
+Shift rules:
+1. The shift host has final say on everything during the shift. Failure to abide by this will result in verbal warnings.
+
+
+2. ALWAYS obey the shift host. Failure to abide by this will cause warnings. 
+
+
+3. Do not use any soundboards or things that cause disturbances. Failure to abide by this will result in a server mute. 
+
+
+4. Do not ping the host unless there are hostiles, early leave, or have joined late. Unless told by the shift host.
+
+
+5. DWIU  officers are our stim-police, which means, they have near the same authority as MRs on events, they may warn, shoot, and detain you if you misbehave on an event.
+
+
+If hostiles are present, do the following:
+
+
+1., DO NOT PANIC!
+Do not engage in combat with the hostiles, unless they open fire first. Attempt to not give hostiles a reason to open fire on the convoy.
+
+
+2., Stay focused
+Keep going with the convoy, unless the hostiles open fire on it.
+
+
+What to do if the convoy is under attack?
+
+
+1., If protection is available, wait until they deal with the enemies. (DWIU is NOT a form of this protection)
+
+
+2., If protection is not available, stay at spawn if possible, if not then get to cover and await further orders by the shift host.
+AWARDS AND CERTIFICATIONS 
+
+
+
+
+
+
+AWARDS
+Anyone can obtain these awards
+
+
+
+
+
+Award
+	Tier
+	Ribbon
+	For AVLO!
+Attend a major event or make a major contribution.
+	3
+	  
+
+	Server booster
+Boost the server. Has tiers
+	1-3
+	  
+
+	Award of Failure
+Successfully do something that results in something failing/going terribly wrong.
+Trainee says: “It was an accident!”
+	-2
+	  
+
+	Mission failed Successfully
+Deliver the supplies even though the dam blew up.
+	2
+	  
+
+	Yes sir!
+Attend a shift hosted by the first in command!
+	3
+	  
+
+	“Back in my day……”
+Become a Certified Logistical Operative before Averon split.
+	3
+	  
+
+	Grinding shall not stop
+Get handpicked for any special position.
+	3
+	  
+
+	Reporting for duty!
+Join DWIU
+	1
+	  
+
+	I can fly!
+Join 61st AST
+	1
+	  
+
+	You can’t do that
+Join E&M
+	3
+	  
+
+	Bricklayer
+Join 173rd E&B S
+	3
+	  
+
+	We are here to help
+Join MoD
+	3
+	  
+
+	
+
+
+
+
+
+
+
+Certifications are 
+Certification
+	For
+	Certified Teacher
+	MR
+	
+
+*AP - Activity Points
+P - Points
+SFL - Single File line
+STS - Shoulder to shoulder.
+LR - Low rank
+MR - Middle rank
+HR - High rank
+Hi-COM - High Command
+DWIU - Divisional Workforce Integrity Upkeep
+E&M - Ethics and Moderation
+173rd E&B S - 173rd Engineering and Building Section 
+Div - Division
+Civ - Civilian
+TLO - Trainee Logistical Operative
+JLO - Junior Logistical Operative
+LO - Logistical Operative/ Logistical Operations
+SLO - Senior Logistical Operative/Specialist Logistical Operative
+SpecLO - Specialist Logistical Operative
+ASO - Assistant Supplies Officer
+SO - Supplies Officer
+SRP - Supply Routes Planner
+SSM - Senior Supply Manager
+SRM - Supply Routes Manager
+AB - Advisory Board
+JOM - Junior Operations Manager
+SOM - Senior Operations Manager
+HOM - Head Operations Manager
+MS - Management Supervisor
+MM - Major Manager
+AOO - Assistant Operations Organiser
+LOO - Lead Operations Organiser
+OC - Operations Commander
+Credits
+oroszlan_kek
+PaulAmorth
+Yunu123
+Karthiktiger4
+T7i2j
